@@ -1,0 +1,12 @@
+# Strict showcase repo protection — never track private data or secrets
+.env
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.json
+*credentials*
+*holdings*
+*token*
+__pycache__/
+*.pyc
